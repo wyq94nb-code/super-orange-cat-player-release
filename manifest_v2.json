@@ -69,10 +69,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.1",
-      "file_name": "downloads/super-orange-cat-player-0.4.0-band10-3.1.33.bin",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/super-orange-cat-player-0.4.2-band10-3.1.33-v65538.bin",
+      "versionCode": 65538,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "## 更新内容\n\n- 新增长文件名滚动显示，方便区分视频和音乐。\n- 优化固件版本识别，提高启用兼容性。\n- 优化启用失败时的错误提示。\n- 修正部分异常提示文案。"
+        },
         {
           "version": "1.0.1",
           "content": "## 更新内容\n\n新增普通版小米手环10适配，支持固件3.1.33。\n支持本地视频、音乐、兼容蓝牙耳机及音乐息屏播放。\n适配胶囊屏布局，支持横竖视频全屏、进度拖动、暂停续播及切换文件。\n使用橘喵应用图标；播放/暂停使用随状态切换的符号。\n安装壳增加分步启用进度和完整错误详情。"
@@ -80,10 +84,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.1",
-      "file_name": "downloads/super-orange-cat-player-0.4.0-band10-3.1.33.bin",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/super-orange-cat-player-0.4.2-band10-3.1.33-v65538.bin",
+      "versionCode": 65538,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "## 更新内容\n\n- 新增长文件名滚动显示，方便区分视频和音乐。\n- 优化固件版本识别，提高启用兼容性。\n- 优化启用失败时的错误提示。\n- 修正部分异常提示文案。"
+        },
         {
           "version": "1.0.1",
           "content": "## 更新内容\n\n新增普通版小米手环10适配，支持固件3.1.33。\n支持本地视频、音乐、兼容蓝牙耳机及音乐息屏播放。\n适配胶囊屏布局，支持横竖视频全屏、进度拖动、暂停续播及切换文件。\n使用橘喵应用图标；播放/暂停使用随状态切换的符号。\n安装壳增加分步启用进度和完整错误详情。"
