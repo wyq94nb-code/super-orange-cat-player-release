@@ -81,10 +81,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.7",
-      "file_name": "downloads/super-orange-cat-player-0.4.4-band10-3.1.33-v65543.bin",
-      "versionCode": 65543,
+      "version": "1.0.8",
+      "file_name": "downloads/super-orange-cat-player-0.4.5-band10-3.1.33-v65544.bin",
+      "versionCode": 65544,
       "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "## 更新内容\n\n- 优化视频播放期间的息屏处理及界面资源释放逻辑，降低部分情况下息屏后无法正常唤醒的风险，提升播放稳定性。"
+        },
         {
           "version": "1.0.7",
           "content": "## 更新内容 本次为重要更新，必须先更新同步器\n\n- 视频和音乐合计最多可导入 200 个文件，原上限为 27 个。\n- 优化批量导入，减少主菜单重复扫描媒体库的次数。\n- 保留原有文件、名称和续播记录。请先更新同步器，再更新播放器。"
@@ -104,10 +108,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.7",
-      "file_name": "downloads/super-orange-cat-player-0.4.4-band10-3.1.33-v65543.bin",
-      "versionCode": 65543,
+      "version": "1.0.8",
+      "file_name": "downloads/super-orange-cat-player-0.4.5-band10-3.1.33-v65544.bin",
+      "versionCode": 65544,
       "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "## 更新内容\n\n- 优化视频播放期间的息屏处理及界面资源释放逻辑，降低部分情况下息屏后无法正常唤醒的风险，提升播放稳定性。"
+        },
         {
           "version": "1.0.7",
           "content": "## 更新内容 本次为重要更新，必须先更新同步器\n\n- 视频和音乐合计最多可导入 200 个文件，原上限为 27 个。\n- 优化批量导入，减少主菜单重复扫描媒体库的次数。\n- 保留原有文件、名称和续播记录。请先更新同步器，再更新播放器。"
